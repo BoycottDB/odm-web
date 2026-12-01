@@ -305,6 +305,9 @@ export default function Accueil() {
               <strong className="text-neutral-900">Nous croyons au pouvoir du boycott</strong> comme acte démocratique puissant. En choisissant de ne plus financer des entreprises dont les pratiques vont à l&apos;encontre de nos valeurs, nous pouvons collectivement réduire leur pouvoir économique et les inciter au changement.
             </p>
             <p className="body-large font-light">
+              <strong className="text-neutral-900">Ce projet nous semble d&apos;intérêt général.</strong> Chaque euro que nous ne donnons plus à ces groupes peut aller ailleurs : en changeant nos habitudes de consommation, nous pouvons aussi donner un coup de pouce à des marques locales méconnues.
+            </p>
+            <p className="body-large font-light">
               Ce site vous permet d&apos;effectuer vos achats en pleine conscience, selon vos propres valeurs, votre seuil de tolérance et votre contexte. Nous ne décidons pas à votre place : <strong>vous avez toujours le choix</strong>. Notre rôle est de rassembler des faits sourcés pour vous aider à décider.
             </p>
             <p className="body-large font-light">
