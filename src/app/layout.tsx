@@ -121,7 +121,7 @@ export default function RootLayout({
             </div>
             <div className="border-t border-secondary pt-8">
               <p className="body-base text-white">
-                &ldquo;Lancez l&apos;ère de la piraterie partout !&rdquo; - Pour une consommation qui favorise la vie plutôt que les profits
+                Pour une consommation qui favorise la vie plutôt que les profits
               </p>
               <div className="text-center mt-4">
                 <a

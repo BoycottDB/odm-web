@@ -66,7 +66,7 @@ export default function MarquePageClient({ marque, slug, autreNom }: MarquePageC
               url={`/marques/${slug}`}
               title={`Qui j'enrichis en consommant ${nom} ?`}
               text={acteurs.length > 0
-                ? `En consommant ${nom}, j'enrichis ${listeActeurs}. Découvrez pourquoi ça peut poser problème.`
+                ? `En consommant ${nom}, j'enrichis ${listeActeurs}. Découvrez leurs controverses documentées et sourcées.`
                 : `Qui j'enrichis en consommant ${nom} ?`}
               variant="primary"
               size="lg"

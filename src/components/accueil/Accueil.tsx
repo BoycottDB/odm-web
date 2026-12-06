@@ -302,16 +302,16 @@ export default function Accueil() {
 
           <div className="prose prose-lg max-w-none text-neutral-700 space-y-6">
             <p className="body-large font-light">
-              <strong className="text-neutral-900">Nous croyons au pouvoir du boycott</strong> comme acte démocratique puissant. En choisissant de ne plus financer des entreprises dont les pratiques vont à l&apos;encontre de nos valeurs, nous pouvons collectivement réduire leur pouvoir économique et les inciter au changement.
+              <strong className="text-neutral-900">Savoir à qui profitent nos achats nous semble d&apos;intérêt général et nous voyons le boycott comme un acte démocratique puissant.</strong>
             </p>
             <p className="body-large font-light">
-              <strong className="text-neutral-900">Ce projet nous semble d&apos;intérêt général.</strong> Chaque euro que nous ne donnons plus à ces groupes peut aller ailleurs : en changeant nos habitudes de consommation, nous pouvons aussi donner un coup de pouce à des marques locales méconnues.
+               En choisissant de ne plus financer des entreprises dont les pratiques vont à l&apos;encontre de nos valeurs, nous pouvons collectivement réduire leur pouvoir économique et les inciter au changement.
             </p>
             <p className="body-large font-light">
-              Ce site vous permet d&apos;effectuer vos achats en pleine conscience, selon vos propres valeurs, votre seuil de tolérance et votre contexte. Nous ne décidons pas à votre place : <strong>vous avez toujours le choix</strong>. Notre rôle est de rassembler des faits sourcés pour vous aider à décider.
+               De plus, chaque euro que nous ne donnons plus à ces entreprises peut aller ailleurs et même servir à donner un coup de pouce à des marques locales méconnues.
             </p>
             <p className="body-large font-light">
-              <em>L&apos;heure est à la mutinerie !</em>
+              Cette plateforme vous permet donc d&apos;effectuer vos achats en pleine conscience, selon vos propres valeurs, votre seuil de tolérance et votre contexte. Notre rôle est simplement de rassembler des faits sourcés mais <strong>c&apos;est toujours à vous de décider qui enrichir</strong>, ou non.
             </p>
           </div>
         </div>
@@ -362,7 +362,7 @@ export default function Accueil() {
                     « Tu boycottes, mais tu as un iPhone ! »
                   </h3>
                   <p className="text-sm text-neutral-600">
-                    Pourquoi cette argument est falacieux alors que tout boycott, même « incomplet » et à l&apos;échelle individuelle, compte.
+                    Pourquoi cet argument est fallacieux alors que tout boycott, même « incomplet » et à l&apos;échelle individuelle, compte.
                   </p>
                 </div>
               </div>
