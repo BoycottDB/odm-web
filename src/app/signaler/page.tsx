@@ -6,7 +6,7 @@ import { EventCard } from '@/components/events/EventCard';
 export const revalidate = 600; // ISR 10 minutes
 
 export const metadata: Metadata = {
-  title: 'Signaler une controverse | Répertoire des marques à boycotter',
+  title: "Signaler une controverse | Qui j'enrichis ?",
   description: 'Contribuez à l\'enrichissement collaboratif de notre base de données. Signalez une controverse liée à une marque, à son groupe ou à une personne qu\'elle enrichit.',
 };
 

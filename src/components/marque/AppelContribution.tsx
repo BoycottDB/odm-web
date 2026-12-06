@@ -8,7 +8,7 @@ export function AppelContribution() {
         Une controverse manque ?
       </h3>
       <p className="text-sm text-neutral-600 mb-4">
-        Ce site est collaboratif : si une controverse n&apos;apparaît pas, c&apos;est que personne ne l&apos;a encore signalée.
+        Ce site est collaboratif : si une controverse n&apos;apparaît pas, c&apos;est peut-être que personne ne l&apos;a encore signalée.
       </p>
       <Link
         href="/signaler"

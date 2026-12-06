@@ -15,7 +15,7 @@ export default function ReponseAttendreMouvement() {
       <div className="border-l-2 border-neutral-200 pl-4">
         <h4 className="body-large font-semibold text-neutral-900 mb-3">Attendre, c&apos;est continuer à enrichir</h4>
         <p className="body-base text-neutral-700 leading-snug mb-3">
-          Si chacun attend que les autres commencent, personne ne commence. Pendant ce temps, notre argent continue d&apos;enrichir des entreprises qui étouffent la concurrence des petits producteurs responsables, concentrent toujours plus de pouvoir économique et, pour certaines, mettent en danger notre planète et nos vies par leurs agissements controversés.
+          Si chacun attend que les autres commencent, personne ne commence. Pendant ce temps, notre argent continue d&apos;enrichir des entreprises qui peuvent étouffer la concurrence des petits producteurs responsables, concentrer toujours plus de pouvoir économique, voire mettre en danger notre planète et nos vies par leurs agissements controversés.
         </p>
       </div>
     </>

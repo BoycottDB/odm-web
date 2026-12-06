@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const acteurs = nomsDesActeursControverses(marque);
   const title = `Qui j'enrichis en consommant ${nom} ?`;
   const description = acteurs.length > 0
-    ? `En consommant ${nom}, j'enrichis ${new Intl.ListFormat('fr', { type: 'conjunction' }).format(acteurs)}. Découvrez pourquoi ça peut poser problème et comment consommer autrement.`
+    ? `En consommant ${nom}, j'enrichis ${new Intl.ListFormat('fr', { type: 'conjunction' }).format(acteurs)}. Découvrez leurs controverses documentées et sourcées et comment consommer autrement.`
     : `Découvrez qui s'enrichit quand vous consommez ${nom} et comment consommer autrement.`;
 
   return {

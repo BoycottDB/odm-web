@@ -33,7 +33,7 @@ export default function ReponseEtats() {
           Pire : en 2025, <a href="https://www.senat.fr/rap/r24-628-1/r24-628-1_mono.html" target="_blank" rel="noopener noreferrer" className={lienClass}>une commission d&apos;enquête du Sénat</a> a conclu que l&apos;État avait caché pendant plus de deux ans les traitements interdits des eaux minérales de Nestlé et que l&apos;Élysée savait « au moins depuis 2022 » que Nestlé « trichait depuis des années ».
         </p>
         <p className="body-base text-neutral-700 leading-snug">
-          Attendre que l&apos;État fasse tout le travail, ce serait oublier qu&apos;il s&apos;accommode très bien du système actuel.
+          Attendre que l&apos;État fasse tout le travail, ce serait oublier qu&apos;il peut très bien s&apos;accommoder du système actuel.
         </p>
       </div>
 

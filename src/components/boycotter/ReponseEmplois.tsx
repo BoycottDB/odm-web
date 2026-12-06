@@ -20,7 +20,7 @@ export default function ReponseEmplois() {
       <div className="border-l-2 border-neutral-200 pl-4">
         <h4 className="body-large font-semibold text-neutral-900 mb-3">Licencier est un choix</h4>
         <p className="body-base text-neutral-700 leading-snug">
-          Quand une marque vend moins, elle a beaucoup de leviers avant de licencier : verser moins de dividendes à ses actionnaires, revoir la rémunération de ses dirigeants, ses prix ou ses investissements. Si elle choisit de licencier, la responsabilité revient à ceux qui prennent cette décision, pas aux personnes qui n&apos;achètent pas ses produits, que ce soit pour raison de boycott intentionnel ou simplement qu&apos;elles s&apos;en foutent de ces produits.
+          Quand une marque vend moins, elle a beaucoup de leviers avant de licencier : verser moins de dividendes à ses actionnaires, revoir la rémunération de ses dirigeants, ses prix ou ses investissements. Si elle choisit de licencier, la responsabilité revient à ceux qui prennent cette décision, pas aux personnes qui n&apos;achètent pas ses produits, que ce soit par boycott ou simplement parce que ces produits ne les intéressent pas.
         </p>
       </div>
 

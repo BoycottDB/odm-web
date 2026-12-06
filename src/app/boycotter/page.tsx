@@ -125,10 +125,10 @@ export default function Boycotter() {
               On peut vite se torturer et culpabiliser d&apos;avoir enrichi des gens ou des entreprises dont les actions sont aux antipodes de nos valeurs, d&apos;autant qu&apos;on est parfois encore contraint de le faire.
             </p>
             <p className="body-base text-neutral-700 leading-snug">
-              Cela dit, <strong>la culpabilité, ce n&apos;est pas à toi de la porter, c&apos;est à eux</strong>.
+              Cela dit, <strong>la culpabilité, ce n&apos;est pas à toi de la porter</strong>.
             </p>
             <p className="body-base text-neutral-700 leading-snug mb-3">
-              Reste indigné·e mais sois indulgent·e avec toi-même.
+              N&apos;arrête jamais de t&apos;indigner mais sois indulgent·e avec toi-même.
             </p>
           </SuiviVisibilite>
         </div>

@@ -16,7 +16,7 @@ export default function ReponseAlternatives() {
       <div className="border-l-2 border-neutral-200 pl-4">
         <h4 className="body-large font-semibold text-neutral-900 mb-3">Les situations peuvent changer</h4>
         <p className="body-base text-neutral-700 leading-snug">
-          Une marque peut être totalement &quot;clean&quot; aujourd&apos;hui et faire quelque chose de grave demain ou se faire racheter par un bénéficiaire controversé comme <strong>Relay</strong> qui appartient maintenant à <strong>Bolloré</strong>.
+          Une marque peut être totalement &quot;clean&quot; aujourd&apos;hui et faire quelque chose de grave demain ou se faire racheter par un bénéficiaire controversé comme <strong>Relay</strong>, passée sous le contrôle du groupe <strong>Bolloré</strong>.
         </p>
       </div>
 
