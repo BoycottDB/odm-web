@@ -129,7 +129,7 @@ export default function Moderation() {
                   <li>Chaque controverse a une source principale, qui établit à elle seule ce que dit le titre. Nous en gardons une copie archivée.</li>
                   <li>Nous privilégions la source d&apos;origine (décision, rapport, étude), puis les médias et les ONG d&apos;enquête indépendants, puis la presse généraliste. Une source militante peut compléter, mais ne suffit pas seule à établir un fait grave.</li>
                   <li>D&apos;autres sources peuvent suivre, sous « Sur le même sujet » : elles parlent de la même affaire, sans forcément en rapporter tous les détails. Chacune a sa copie archivée.</li>
-                  <li>Un média détenu par une personne ou un groupe présent sur le site n&apos;est jamais la source principale. Il peut figurer sous « Sur le même sujet », toujours en minorité, avec un lien vers sa copie archivée seulement : ainsi, nous ne lui envoyons aucune visite.</li>
+                  <li>Un média détenu par une personne ou un groupe présent sur le site n&apos;est jamais la source principale. Il peut figurer sous « Sur le même sujet », avec un lien vers sa copie archivée seulement : ainsi, nous ne lui envoyons aucune visite.</li>
                 </ul>
               </div>
 
