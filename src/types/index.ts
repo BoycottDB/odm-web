@@ -119,11 +119,20 @@ export interface Categorie {
   updated_at: string;
 }
 
+// Source « Sur le même sujet » : lien construit par l'API (copie archivée pour un média fiché)
+export interface SourceSecondaire {
+  media: string;
+  lien: string;
+  fiche: boolean;
+}
+
 export interface Evenement {
   id: number | string; // Peut être virtuel (string) ou réel (number)
   titre: string; // Renommé de 'description' pour plus de clarté
   date: string;
   source_url: string;
+  source_media?: string | null; // Nom du média de la source principale
+  sources_secondaires?: SourceSecondaire[];
   reponse?: string; // URL de la réponse officielle de la marque à la controverse
   categorie?: Categorie | null;
   // Champs techniques pour autres contextes (admin, etc.)
@@ -251,6 +260,8 @@ export interface ControverseBeneficiaire {
   beneficiaire_id: number;
   titre: string;
   source_url: string;
+  source_media?: string | null; // Nom du média de la source principale
+  sources_secondaires?: SourceSecondaire[];
   ordre: number;
   
   // NOUVEAUX champs pour alignement avec Evenement
