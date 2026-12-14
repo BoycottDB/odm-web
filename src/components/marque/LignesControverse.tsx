@@ -44,7 +44,7 @@ const nomSourcePrincipale = (controverse: Controverse) => {
 // « de BlackRock », « d'Unilever » : élision devant une voyelle ou un h
 const deNom = (nom: string) => (/^[aeiouyhàâäéèêëîïôöùûü]/i.test(nom) ? `d'${nom}` : `de ${nom}`);
 
-// Sources sur une ligne (« Source : Média ↗ » ou « Sources (N) » qui déplie la liste),
+// « Source : Média ↗ », suivi de « + N sur le même sujet » qui déplie les autres sources,
 // puis « Réponse de [acteur] ↗ » sur la ligne suivante
 export const LigneLiens = ({ controverse, sourceType, marqueNom, blocNom }: LigneLiensProps) => {
   const [ouvert, setOuvert] = useState(false);
@@ -71,32 +71,29 @@ export const LigneLiens = ({ controverse, sourceType, marqueNom, blocNom }: Lign
 
   return (
     <div className="text-xs leading-normal">
-      {secondaires.length === 0 ? (
-        <div>
-          <span className="text-neutral-500">Source :</span> {lienPrincipal}
-        </div>
-      ) : (
-        <>
-          <div>
-            <button
-              type="button"
-              className={`${lienClass} cursor-pointer`}
-              aria-expanded={ouvert}
-              aria-controls={idListe}
-              onClick={basculer}
-            >
-              <span className="inline-flex items-center gap-1">
-                Sources ({secondaires.length + 1})
-                <ChevronDown
-                  className={`w-3 h-3 motion-safe:transition-transform ${ouvert ? 'rotate-180' : ''}`}
-                  strokeWidth={2.5}
-                  aria-hidden="true"
-                />
-              </span>
-            </button>
-          </div>
-          <ListeSources id={idListe} ouvert={ouvert} principale={lienPrincipal} secondaires={secondaires} suivi={suivi} />
-        </>
+      <div>
+        <span className="text-neutral-500">Source :</span> {lienPrincipal}
+        {secondaires.length > 0 && (
+          <button
+            type="button"
+            className="inline-block py-[3px] ml-1.5 whitespace-nowrap text-neutral-500 font-medium hover:text-accent-700 transition-colors cursor-pointer"
+            aria-expanded={ouvert}
+            aria-controls={idListe}
+            onClick={basculer}
+          >
+            <span className="inline-flex items-center gap-1">
+              + {secondaires.length} sur le même sujet
+              <ChevronDown
+                className={`w-3 h-3 motion-safe:transition-transform ${ouvert ? 'rotate-180' : ''}`}
+                strokeWidth={2.5}
+                aria-hidden="true"
+              />
+            </span>
+          </button>
+        )}
+      </div>
+      {secondaires.length > 0 && (
+        <ListeSources id={idListe} ouvert={ouvert} secondaires={secondaires} suivi={suivi} />
       )}
       {controverse.reponse && (
         <div>
